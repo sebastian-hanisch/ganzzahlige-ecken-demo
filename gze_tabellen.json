@@ -1,0 +1,621 @@
+{
+ "census": {
+  "je_n": {
+   "2": {
+    "graphen": 2,
+    "gebrochen_kanten": 0,
+    "ganzzahlig_kanten": 2,
+    "nenner_kanten": {},
+    "gebrochen_dreiecke": 0,
+    "ganzzahlig_dreiecke": 2,
+    "nenner_dreiecke": {},
+    "neu_dreiecke": 0,
+    "mehr_dreiecke": 0,
+    "neu_gegen_kanten_dreiecke": 0,
+    "gebrochen_cliquen": 0,
+    "ganzzahlig_cliquen": 2,
+    "nenner_cliquen": {},
+    "neu_cliquen": 0,
+    "mehr_cliquen": 0,
+    "neu_gegen_kanten_cliquen": 0,
+    "gebrochen_kreise": 0,
+    "ganzzahlig_kreise": 2,
+    "nenner_kreise": {},
+    "neu_kreise": 0,
+    "mehr_kreise": 0,
+    "neu_gegen_kanten_kreise": 0,
+    "gebrochen_antiloecher": 0,
+    "ganzzahlig_antiloecher": 2,
+    "nenner_antiloecher": {},
+    "neu_antiloecher": 0,
+    "mehr_antiloecher": 0,
+    "neu_gegen_kanten_antiloecher": 0,
+    "schnitt_dreieck": 0,
+    "schnitt_nur_kreis": 0,
+    "schnitt_keine": 0,
+    "neu_nach_cliquen_und_kreisen": 0,
+    "t_perfekt": 2,
+    "facetten_clique": 0,
+    "facetten_kreis": 0,
+    "facetten_antiloch": 0,
+    "facetten_rang": 0,
+    "facetten_koeffizient": 0,
+    "facetten_ohne_schnitt": 0,
+    "rang_genuegt": 2,
+    "koeffizient_noetig": 0,
+    "matroid": 2,
+    "rang_ohne_matroid": 0,
+    "hoechste": {
+     "0": 2
+    }
+   },
+   "3": {
+    "graphen": 4,
+    "gebrochen_kanten": 1,
+    "ganzzahlig_kanten": 3,
+    "nenner_kanten": {
+     "2": 1
+    },
+    "gebrochen_dreiecke": 0,
+    "ganzzahlig_dreiecke": 4,
+    "nenner_dreiecke": {},
+    "neu_dreiecke": 0,
+    "mehr_dreiecke": 0,
+    "neu_gegen_kanten_dreiecke": 0,
+    "gebrochen_cliquen": 0,
+    "ganzzahlig_cliquen": 4,
+    "nenner_cliquen": {},
+    "neu_cliquen": 0,
+    "mehr_cliquen": 0,
+    "neu_gegen_kanten_cliquen": 0,
+    "gebrochen_kreise": 0,
+    "ganzzahlig_kreise": 4,
+    "nenner_kreise": {},
+    "neu_kreise": 0,
+    "mehr_kreise": 0,
+    "neu_gegen_kanten_kreise": 0,
+    "gebrochen_antiloecher": 0,
+    "ganzzahlig_antiloecher": 4,
+    "nenner_antiloecher": {},
+    "neu_antiloecher": 0,
+    "mehr_antiloecher": 0,
+    "neu_gegen_kanten_antiloecher": 0,
+    "schnitt_dreieck": 1,
+    "schnitt_nur_kreis": 0,
+    "schnitt_keine": 0,
+    "neu_nach_cliquen_und_kreisen": 0,
+    "t_perfekt": 4,
+    "facetten_clique": 1,
+    "facetten_kreis": 0,
+    "facetten_antiloch": 0,
+    "facetten_rang": 0,
+    "facetten_koeffizient": 0,
+    "facetten_ohne_schnitt": 0,
+    "rang_genuegt": 4,
+    "koeffizient_noetig": 0,
+    "matroid": 3,
+    "rang_ohne_matroid": 1,
+    "hoechste": {
+     "0": 3,
+     "1": 1
+    }
+   },
+   "4": {
+    "graphen": 11,
+    "gebrochen_kanten": 12,
+    "ganzzahlig_kanten": 7,
+    "nenner_kanten": {
+     "2": 12
+    },
+    "gebrochen_dreiecke": 1,
+    "ganzzahlig_dreiecke": 10,
+    "nenner_dreiecke": {
+     "3": 1
+    },
+    "neu_dreiecke": 1,
+    "mehr_dreiecke": 0,
+    "neu_gegen_kanten_dreiecke": 1,
+    "gebrochen_cliquen": 0,
+    "ganzzahlig_cliquen": 11,
+    "nenner_cliquen": {},
+    "neu_cliquen": 0,
+    "mehr_cliquen": 0,
+    "neu_gegen_kanten_cliquen": 0,
+    "gebrochen_kreise": 0,
+    "ganzzahlig_kreise": 11,
+    "nenner_kreise": {},
+    "neu_kreise": 0,
+    "mehr_kreise": 0,
+    "neu_gegen_kanten_kreise": 0,
+    "gebrochen_antiloecher": 0,
+    "ganzzahlig_antiloecher": 11,
+    "nenner_antiloecher": {},
+    "neu_antiloecher": 0,
+    "mehr_antiloecher": 0,
+    "neu_gegen_kanten_antiloecher": 0,
+    "schnitt_dreieck": 12,
+    "schnitt_nur_kreis": 0,
+    "schnitt_keine": 0,
+    "neu_nach_cliquen_und_kreisen": 0,
+    "t_perfekt": 10,
+    "facetten_clique": 5,
+    "facetten_kreis": 0,
+    "facetten_antiloch": 0,
+    "facetten_rang": 0,
+    "facetten_koeffizient": 0,
+    "facetten_ohne_schnitt": 0,
+    "rang_genuegt": 11,
+    "koeffizient_noetig": 0,
+    "matroid": 5,
+    "rang_ohne_matroid": 6,
+    "hoechste": {
+     "0": 7,
+     "1": 4
+    }
+   },
+   "5": {
+    "graphen": 34,
+    "gebrochen_kanten": 143,
+    "ganzzahlig_kanten": 13,
+    "nenner_kanten": {
+     "2": 143
+    },
+    "gebrochen_dreiecke": 16,
+    "ganzzahlig_dreiecke": 28,
+    "nenner_dreiecke": {
+     "2": 1,
+     "3": 15
+    },
+    "neu_dreiecke": 15,
+    "mehr_dreiecke": 0,
+    "neu_gegen_kanten_dreiecke": 15,
+    "gebrochen_cliquen": 1,
+    "ganzzahlig_cliquen": 33,
+    "nenner_cliquen": {
+     "2": 1
+    },
+    "neu_cliquen": 0,
+    "mehr_cliquen": 0,
+    "neu_gegen_kanten_cliquen": 0,
+    "gebrochen_kreise": 0,
+    "ganzzahlig_kreise": 34,
+    "nenner_kreise": {},
+    "neu_kreise": 0,
+    "mehr_kreise": 0,
+    "neu_gegen_kanten_kreise": 0,
+    "gebrochen_antiloecher": 0,
+    "ganzzahlig_antiloecher": 34,
+    "nenner_antiloecher": {},
+    "neu_antiloecher": 0,
+    "mehr_antiloecher": 0,
+    "neu_gegen_kanten_antiloecher": 0,
+    "schnitt_dreieck": 142,
+    "schnitt_nur_kreis": 1,
+    "schnitt_keine": 0,
+    "neu_nach_cliquen_und_kreisen": 0,
+    "t_perfekt": 29,
+    "facetten_clique": 34,
+    "facetten_kreis": 1,
+    "facetten_antiloch": 0,
+    "facetten_rang": 0,
+    "facetten_koeffizient": 0,
+    "facetten_ohne_schnitt": 0,
+    "rang_genuegt": 34,
+    "koeffizient_noetig": 0,
+    "matroid": 7,
+    "rang_ohne_matroid": 27,
+    "hoechste": {
+     "0": 13,
+     "1": 20,
+     "2": 1
+    }
+   },
+   "6": {
+    "graphen": 156,
+    "gebrochen_kanten": 2026,
+    "ganzzahlig_kanten": 35,
+    "nenner_kanten": {
+     "2": 2026
+    },
+    "gebrochen_dreiecke": 248,
+    "ganzzahlig_dreiecke": 112,
+    "nenner_dreiecke": {
+     "2": 13,
+     "3": 235
+    },
+    "neu_dreiecke": 235,
+    "mehr_dreiecke": 0,
+    "neu_gegen_kanten_dreiecke": 235,
+    "gebrochen_cliquen": 13,
+    "ganzzahlig_cliquen": 148,
+    "nenner_cliquen": {
+     "2": 13
+    },
+    "neu_cliquen": 0,
+    "mehr_cliquen": 0,
+    "neu_gegen_kanten_cliquen": 0,
+    "gebrochen_kreise": 4,
+    "ganzzahlig_kreise": 153,
+    "nenner_kreise": {
+     "3": 3,
+     "5": 1
+    },
+    "neu_kreise": 4,
+    "mehr_kreise": 0,
+    "neu_gegen_kanten_kreise": 4,
+    "gebrochen_antiloecher": 4,
+    "ganzzahlig_antiloecher": 153,
+    "nenner_antiloecher": {
+     "3": 3,
+     "5": 1
+    },
+    "neu_antiloecher": 0,
+    "mehr_antiloecher": 0,
+    "neu_gegen_kanten_antiloecher": 4,
+    "schnitt_dreieck": 2013,
+    "schnitt_nur_kreis": 13,
+    "schnitt_keine": 0,
+    "neu_nach_cliquen_und_kreisen": 3,
+    "t_perfekt": 117,
+    "facetten_clique": 277,
+    "facetten_kreis": 6,
+    "facetten_antiloch": 0,
+    "facetten_rang": 2,
+    "facetten_koeffizient": 1,
+    "facetten_ohne_schnitt": 0,
+    "rang_genuegt": 155,
+    "koeffizient_noetig": 1,
+    "matroid": 11,
+    "rang_ohne_matroid": 144,
+    "hoechste": {
+     "0": 35,
+     "1": 113,
+     "2": 5,
+     "3": 2,
+     "4": 1
+    }
+   },
+   "7": {
+    "graphen": 1044,
+    "gebrochen_kanten": 38864,
+    "ganzzahlig_kanten": 88,
+    "nenner_kanten": {
+     "2": 38864
+    },
+    "gebrochen_dreiecke": 5389,
+    "ganzzahlig_dreiecke": 568,
+    "nenner_dreiecke": {
+     "2": 358,
+     "3": 5025,
+     "4": 6
+    },
+    "neu_dreiecke": 5031,
+    "mehr_dreiecke": 0,
+    "neu_gegen_kanten_dreiecke": 5031,
+    "gebrochen_cliquen": 361,
+    "ganzzahlig_cliquen": 906,
+    "nenner_cliquen": {
+     "2": 358,
+     "3": 3
+    },
+    "neu_cliquen": 3,
+    "mehr_cliquen": 0,
+    "neu_gegen_kanten_cliquen": 3,
+    "gebrochen_kreise": 234,
+    "ganzzahlig_kreise": 968,
+    "nenner_kreise": {
+     "3": 191,
+     "4": 4,
+     "5": 36,
+     "7": 2,
+     "9": 1
+    },
+    "neu_kreise": 232,
+    "mehr_kreise": 32,
+    "neu_gegen_kanten_kreise": 234,
+    "gebrochen_antiloecher": 233,
+    "ganzzahlig_antiloecher": 969,
+    "nenner_antiloecher": {
+     "3": 190,
+     "4": 4,
+     "5": 36,
+     "7": 2,
+     "9": 1
+    },
+    "neu_antiloecher": 0,
+    "mehr_antiloecher": 0,
+    "neu_gegen_kanten_antiloecher": 233,
+    "schnitt_dreieck": 38506,
+    "schnitt_nur_kreis": 358,
+    "schnitt_keine": 0,
+    "neu_nach_cliquen_und_kreisen": 76,
+    "t_perfekt": 627,
+    "facetten_clique": 2997,
+    "facetten_kreis": 96,
+    "facetten_antiloch": 1,
+    "facetten_rang": 73,
+    "facetten_koeffizient": 20,
+    "facetten_ohne_schnitt": 0,
+    "rang_genuegt": 1026,
+    "koeffizient_noetig": 18,
+    "matroid": 15,
+    "rang_ohne_matroid": 1011,
+    "hoechste": {
+     "0": 88,
+     "1": 818,
+     "2": 63,
+     "3": 57,
+     "4": 18
+    }
+   }
+  },
+  "summe": {
+   "graphen": 1251,
+   "gebrochen_kanten": 41046,
+   "ganzzahlig_kanten": 148,
+   "nenner_kanten": {
+    "2": 41046
+   },
+   "gebrochen_dreiecke": 5654,
+   "ganzzahlig_dreiecke": 724,
+   "nenner_dreiecke": {
+    "2": 372,
+    "3": 5276,
+    "4": 6
+   },
+   "neu_dreiecke": 5282,
+   "mehr_dreiecke": 0,
+   "neu_gegen_kanten_dreiecke": 5282,
+   "gebrochen_cliquen": 375,
+   "ganzzahlig_cliquen": 1104,
+   "nenner_cliquen": {
+    "2": 372,
+    "3": 3
+   },
+   "neu_cliquen": 3,
+   "mehr_cliquen": 0,
+   "neu_gegen_kanten_cliquen": 3,
+   "gebrochen_kreise": 238,
+   "ganzzahlig_kreise": 1172,
+   "nenner_kreise": {
+    "3": 194,
+    "4": 4,
+    "5": 37,
+    "7": 2,
+    "9": 1
+   },
+   "neu_kreise": 236,
+   "mehr_kreise": 32,
+   "neu_gegen_kanten_kreise": 238,
+   "gebrochen_antiloecher": 237,
+   "ganzzahlig_antiloecher": 1173,
+   "nenner_antiloecher": {
+    "3": 193,
+    "4": 4,
+    "5": 37,
+    "7": 2,
+    "9": 1
+   },
+   "neu_antiloecher": 0,
+   "mehr_antiloecher": 0,
+   "neu_gegen_kanten_antiloecher": 237,
+   "schnitt_dreieck": 40674,
+   "schnitt_nur_kreis": 372,
+   "schnitt_keine": 0,
+   "neu_nach_cliquen_und_kreisen": 79,
+   "t_perfekt": 789,
+   "facetten_clique": 3314,
+   "facetten_kreis": 103,
+   "facetten_antiloch": 1,
+   "facetten_rang": 75,
+   "facetten_koeffizient": 21,
+   "facetten_ohne_schnitt": 0,
+   "rang_genuegt": 1232,
+   "koeffizient_noetig": 19,
+   "matroid": 43,
+   "rang_ohne_matroid": 1189,
+   "hoechste": {
+    "0": 148,
+    "1": 956,
+    "2": 69,
+    "3": 59,
+    "4": 19
+   }
+  }
+ },
+ "familien": [
+  {
+   "art": "konflikt",
+   "n": 8,
+   "anzahl": 500,
+   "seed_von": 21000,
+   "seed_bis": 21499,
+   "hoechste": [
+    45,
+    416,
+    20,
+    19,
+    0
+   ],
+   "kanten_gesamt": 4800,
+   "facetten_median": 13.0,
+   "facetten_max": 21,
+   "gebrochen_median": 55.0,
+   "gebrochen_max": 198
+  },
+  {
+   "art": "konflikt",
+   "n": 10,
+   "anzahl": 500,
+   "seed_von": 21000,
+   "seed_bis": 21499,
+   "hoechste": [
+    5,
+    353,
+    56,
+    81,
+    5
+   ],
+   "kanten_gesamt": 7743,
+   "facetten_median": 17.0,
+   "facetten_max": 26,
+   "gebrochen_median": 376.0,
+   "gebrochen_max": 866
+  },
+  {
+   "art": "konflikt",
+   "n": 12,
+   "anzahl": 200,
+   "seed_von": 21000,
+   "seed_bis": 21199,
+   "hoechste": [
+    0,
+    101,
+    24,
+    61,
+    14
+   ],
+   "kanten_gesamt": 4438,
+   "facetten_median": 22.0,
+   "facetten_max": 37,
+   "gebrochen_median": 2014.5,
+   "gebrochen_max": 3658
+  },
+  {
+   "art": "gnp",
+   "n": 8,
+   "anzahl": 500,
+   "seed_von": 21000,
+   "seed_bis": 21499,
+   "hoechste": [
+    36,
+    302,
+    86,
+    69,
+    7
+   ],
+   "kanten_gesamt": 5622,
+   "facetten_median": 15.0,
+   "facetten_max": 22,
+   "gebrochen_median": 68.0,
+   "gebrochen_max": 150
+  },
+  {
+   "art": "gnp",
+   "n": 10,
+   "anzahl": 500,
+   "seed_von": 21000,
+   "seed_bis": 21499,
+   "hoechste": [
+    3,
+    133,
+    82,
+    195,
+    87
+   ],
+   "kanten_gesamt": 9079,
+   "facetten_median": 22.0,
+   "facetten_max": 44,
+   "gebrochen_median": 444.0,
+   "gebrochen_max": 768
+  },
+  {
+   "art": "gnp",
+   "n": 12,
+   "anzahl": 200,
+   "seed_von": 21000,
+   "seed_bis": 21199,
+   "hoechste": [
+    0,
+    11,
+    5,
+    66,
+    118
+   ],
+   "kanten_gesamt": 5265,
+   "facetten_median": 33.0,
+   "facetten_max": 77,
+   "gebrochen_median": 2393.5,
+   "gebrochen_max": 3373
+  }
+ ],
+ "falle": [
+  {
+   "name": "Atlas 2 bis 7 Knoten, Werte 1",
+   "anzahl": 1251,
+   "A": 148,
+   "B": 187,
+   "C": 135,
+   "D": 83,
+   "E": 698
+  },
+  {
+   "name": "G(8; 0,4), Werte 1",
+   "anzahl": 2000,
+   "A": 137,
+   "B": 182,
+   "C": 956,
+   "D": 497,
+   "E": 228
+  },
+  {
+   "name": "G(8; 0,4), Werte 1 bis 100",
+   "anzahl": 2000,
+   "A": 137,
+   "B": 1119,
+   "C": 15,
+   "D": 348,
+   "E": 381
+  },
+  {
+   "name": "K(8; 15; 100), Werte 1",
+   "anzahl": 2000,
+   "A": 188,
+   "B": 149,
+   "C": 605,
+   "D": 510,
+   "E": 548
+  },
+  {
+   "name": "K(8; 15; 100), Werte 1 bis 100",
+   "anzahl": 2000,
+   "A": 188,
+   "B": 913,
+   "C": 17,
+   "D": 398,
+   "E": 484
+  }
+ ],
+ "highs": {
+  "scipy": "1.18.1",
+  "methode": "highs-ds",
+  "toleranz": 1e-06,
+  "zeilen": [
+   {
+    "name": "Atlas 2 bis 7 Knoten, Werte 1",
+    "c": 135,
+    "ganzzahlig_in_c": 66
+   },
+   {
+    "name": "G(8; 0,4), Werte 1",
+    "c": 956,
+    "ganzzahlig_in_c": 558
+   },
+   {
+    "name": "G(8; 0,4), Werte 1 bis 100",
+    "c": 15,
+    "ganzzahlig_in_c": 7
+   },
+   {
+    "name": "K(8; 15; 100), Werte 1",
+    "c": 605,
+    "ganzzahlig_in_c": 347
+   },
+   {
+    "name": "K(8; 15; 100), Werte 1 bis 100",
+    "c": 17,
+    "ganzzahlig_in_c": 9
+   }
+  ]
+ }
+}
