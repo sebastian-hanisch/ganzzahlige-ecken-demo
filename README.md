@@ -145,7 +145,7 @@ Laufzeit-venv mit Python 3.14 unter Windows, alles, was ein Lauf rechnet, ohne Z
 - **Eigenschaften** (`tests/test_eigenschaften_ganzzahlige_ecken.py`): Umnummerieren ändert keine Anzahl; stabile Mengen sind auf jeder Stufe Ecken; jede gebrochene Ecke verletzt eine Facette, deren Koeffizienten als Werte das LP über das Optimum heben.
 - **Randfälle, Verdikte, Presets, Layout, App, PDF, Bilder, Claims** und der Kopier-Test des Zufallsgenerators (übersprungen, wenn die Vorlage nicht neben dem Repo liegt).
 
-Zusammen 774 Tests.
+Zusammen 779 Tests.
 
 ## Dateistruktur
 

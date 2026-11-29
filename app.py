@@ -13,6 +13,11 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
+# ruff: noqa: E402  (die Hilfsimporte stehen absichtlich hinter dem ersten Aufruf von modul_frisch)
+import modul_frisch
+
+modul_frisch.aktualisieren(__file__)      # vor den Hilfsimporten: nach einem Update neu laden, bevor einzelne Namen importiert werden
+
 import gze_constants as C
 import gze_dd as D
 import gze_evaluation as E
@@ -35,9 +40,8 @@ from gze_presets import (
     sync_query_params,
     wert,
 )
-import modul_frisch
 
-modul_frisch.aktualisieren(__file__)      # geänderte Hilfsmodule nach einem Update neu laden (die Cloud behält sie sonst bis zum Neustart)
+modul_frisch.aktualisieren(__file__)      # zweiter Aufruf: Stand der eben erst geladenen Hilfsmodule merken
 
 st.set_page_config(page_title="Alle Ecken, alle Facetten – Sebastian Hanisch", layout="wide")
 
