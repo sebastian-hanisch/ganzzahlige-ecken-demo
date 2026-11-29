@@ -1,7 +1,6 @@
 # Alle Ecken, alle Facetten – Streamlit-Demo
 
-<!-- TODO nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-ganzzahlige-ecken-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-ganzzahlige-ecken-demo.streamlit.app/)**
 
 Konzept-Demo zur polyedrischen Kombinatorik in der „Konzepte“-Reihe der Website „Sebastian Hanisch – Operations Research und Machine Learning“. Gesucht sind **stabile Mengen** in kleinen Graphen, also Knotenmengen ohne Kante (Aufträge, die sich nicht ausschließen). Die App zeigt **alle Ecken** des Kanten-LP neben **allen Facetten** der ganzzahligen Hülle.
 
